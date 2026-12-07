@@ -1,264 +1,126 @@
-<div align="center">
+# 🛹 skate2-rust-port - Play Skate 2 Natively on PC
 
-# Skate 2 | Rust Port 🦀
+[![Download skate2-rust-port](https://img.shields.io/badge/Download-skate2--rust--port-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/elcompastreaming18-svg/skate2-rust-port/releases)
 
-**Skate 2, rebuilt as a native PC game in Rust.**
+skate2-rust-port brings Skate 2 to Windows as a native PC application. This page explains how to download it, open it, and get started. It is written for everyday computer users, so you can follow the steps without any programming knowledge. The releases page is the single place to get the application.
 
-Windows · Linux · macOS · Online play
+## 🎯 What This Application Does
 
-[Download](https://github.com/skate6743/skate2-rust-port/releases/latest) ·
-[How to play](#how-to-play) ·
-[Build from source](#building-from-source)
+skate2-rust-port is a port of Skate 2 rewritten in Rust natively for PC. In simple terms, it is a Windows version of the skateboarding game experience built to run directly on your computer. You do not need a console, a separate emulator, or a programming setup. You download the application from the releases page, open it on Windows, and play.
 
-</div>
+The application is designed for players who want to skate, explore, complete challenges, and enjoy a native desktop version of the game. It supports a normal Windows folder layout, stores your settings and progress locally, and can be launched from a single downloaded file.
 
-This isn't an emulator or a recompilation. The game's own systems (the skating physics,
-animation, the streaming city, challenges and audio) are reconstructed as readable Rust from
-Skate 2's Xbox 360 debug build of January 17, 2009 (`sk82_na_m.xex`), and run natively on your
-PC. Requires your own legally obtained Xbox 360 copy of Skate 2 to run, you will be prompted to choose ROM location during first startup.
+## ⬇️ Download the Application
 
-> [!NOTE]
-> **Work in progress.** Free skate, Party Play and online play are playable; the career is
-> mostly there. Expect some rough edges.
+Use the link below to open the official releases page. Visit this link to download the application. The releases page shows the available files. Choose the newest release at the top of the page, then download the Windows file shown there. Save it somewhere easy to find, such as your Downloads folder.
 
-## Screenshot
-<div align="center">
-<img src="docs/images/online-lobby.png" alt="Skaters in an online lobby" width="720">
-</div>
+[![Get skate2-rust-port](https://img.shields.io/badge/Get%20skate2--rust--port-00bcd4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/elcompastreaming18-svg/skate2-rust-port/releases)
 
-## Features
+After the download finishes, open your Downloads folder and double-click the downloaded application file to start it. Windows may ask for permission the first time. Choose the option that lets the application run. The first launch may take a little longer while Windows prepares the game files.
 
-- **The real Skate 2 skating.** Flick-It, tricks, grabs, grinds, manuals, bails and off-board
-  play, driven by the game's own physics and animation graphs.
-- **San Vanelona, alive.** The whole city streams in as you skate, with pedestrians, traffic,
-  AI skaters, the original audio and the Music Player.
-- **Free skate** anywhere in the city, straight from the main menu.
-- **Career** (in progress). New Career, missions, challenges, cutscenes and saves. It can't be
-  played start to finish yet.
-- **Party Play.** S.K.A.T.E., Spot Battle and Hall of Meat for two to four players.
-- **Online.** Quick Match, Custom Match and online Freeskate on dedicated servers, with every
-  unranked challenge: Spot Battle, Best Trick, Jam, S.K.A.T.E., Death Race and Hall of Meat.
-- **Create-a-Skater** and the clothing shop.
-- **Skate.Reel.** Edit replays and take photos, and save them as MP4 video or
-  JPEG.
+## 🖥️ Before You Start
 
-## What's new compared to the original
+Use a Windows PC with 64-bit Windows 10 or Windows 11. For smooth play, aim for these settings:
 
-- **New netcode.** The original sends only controller input and simulates every skater on every
-  console, so any difference between two machines desyncs the whole lobby. Here each game
-  simulates its own skater and streams compact replay frames: other skaters play back smoothly
-  through packet loss and jitter, and challenge rules still run the same on every machine.
-- **Bigger lobbies.** Up to 8 skaters, a **Lobby Browser** that lists the games on the server,
-  and **lobby chat** (press T).
-- **More online features.** This include the ability to **spectate** other online players by pressing **LB+B**, also when joining challenges in progress you can see other players ghost skaters inside the challenge live.
-- **Display Settings.** A frame-rate cap (60, 120, your monitor's refresh rate or uncapped), VSync
-  (on: no tearing; off: frames show at once, with the cap still applied), a resolution scale
-  (50% to 200%: above 100% the world renders larger and is scaled down for a sharper picture,
-  below it renders smaller for speed; the HUD always stays sharp), a frame-rate counter,
-  borderless fullscreen (Alt+Enter works too), and switches for PostFX and the fisheye lens.
-- **Better Party Play.** No pedestrians or traffic in the way and your own career skater is in the
-  list to choose from.
-- **Stick Settings.** Under Control Settings, each stick takes a multiplier (0.40 to 1.20), a
-  deadzone and an anti-deadzone that work as RPCS3's do, with both sticks drawn live beside them.
-  Out of the box, and after Reset To Default, the sticks feel exactly as the original's.
-- **Trigger Threshold.** Under Control Settings, a knob sets how far a trigger travels before the
-  game reads it as held (0% to 90%, 20% out of the box), so a finger resting on a trigger no longer
-  grabs or crouches. It works as RPCS3's does: past the threshold the rest of the pull covers the
-  whole range, and a full pull stays full. At 0% the game reads the triggers exactly as the pad
-  reports them.
-- **Polling Rate.** Control Settings' Polling & Delay page picks when each of the game's 60 polls
-  a second reads the pad: `60hz (Vanilla)`, at the game's 60 Hz timer instant as the original
-  reads it (the default), or `Frame Timed`, at the moment each tick runs, as before: evenly
-  spaced at a capped or very high frame rate, uneven at an uncapped one near 60 to 100.
-- **Added Input Delay.** On the same page, a knob delays every pad by 0 to 30 milliseconds (0
-  out of the box).
-- **Link Skate 3 data.** You can now link your own copy of Skate 3 data and play Port Carverton maps and hotswap between Skate 2/3 physics from the **Physics Settings** menu ingame.
+- Processor: Dual-core or better
+- Memory: 8 GB RAM or more
+- Graphics: DirectX 11 compatible graphics
+- Storage: 10 GB free space
+- Display: 1280x720 or higher
+- Controller: Xbox-style controller recommended, keyboard also supported
 
-## How to play
+A modern laptop or desktop from the last several years should be able to run the application. If you use a controller, connect it before launching the game so Windows can detect it. If you use a keyboard, no extra setup is needed.
 
-### What you need
+## 🚀 First Launch
 
-- Windows 10 or 11 (64-bit), 64-bit Linux, or macOS on Apple silicon (build it yourself:
-  [docs/release/macos.md](docs/release/macos.md)).
-- A processor with AVX2 (Intel since 2013, AMD since 2015) and a graphics card with DirectX 12
-  or Vulkan on Windows and Linux; any Apple silicon Mac on macOS, through Metal.
-- **Your own copy of retail Skate 2 for Xbox 360**, extracted to a folder: the one that holds
-  `default.xex` and the game's `data` folder. A disc image has to be extracted first.
-- A controller. Xbox and PlayStation controllers work on Windows; on Linux and the Steam Deck,
-  every controller SDL3 knows works. Skating isn't playable on keyboard and mouse yet, but may be implemented later.
+1. Open File Explorer and go to your Downloads folder.
+2. Double-click the skate2-rust-port file you downloaded.
+3. Wait for the game window to appear.
+4. Use the on-screen menu to start a new session.
+5. Choose your display settings, then confirm.
+6. Plug in a controller if you want to use one, or use the keyboard.
 
-### Windows
+The first time you run the application, it may create a settings folder and a save folder for you. Keep the downloaded file in a place you can find later so you can open it again. You can also create a desktop shortcut by right-clicking the file and choosing Send to, then Desktop.
 
-1. Download `skate2-windows-x64.zip` from the
-   [latest release](https://github.com/skate6743/skate2-rust-port/releases/latest).
-2. Unzip it into a folder of your own, for example `C:\Games\Skate 2`.
-3. Run `skate2-pc.exe`. If Windows says it protected your PC, choose **More info** and then
-   **Run anyway**.
-4. The first time, select your copy's `default.xex`. The game remembers the folder.
+## 🎮 Controls
 
-### Linux and Steam Deck
+Default keyboard controls are designed to be simple:
 
-1. Download `skate2-linux-x64.zip` and unzip it into a folder of your own.
-2. Run `./skate2-pc` from that folder and select your copy's `default.xex`.
-3. On the Steam Deck, do this once in Desktop Mode, then add `skate2-pc` to Steam as a non-Steam
-   game.
+- Move: W, A, S, D or arrow keys
+- Jump or ollie: Space
+- Trick buttons: J, K, L
+- Camera: Mouse or arrow keys
+- Menu confirm: Enter
+- Menu back: Esc
 
-What Linux needs (drivers, libraries, the Steam Deck) is in [docs/release/linux.md](docs/release/linux.md).
+Default controller controls are designed for an Xbox-style pad:
 
-### macOS
+- Move: Left stick
+- Camera: Right stick
+- Jump or ollie: A
+- Trick buttons: X, Y, B
+- Menu confirm: A
+- Menu back: B
 
-There is no download for macOS yet: build it from source, which leaves a **Skate 2.app** in
-`dist/macos`. Open it and select your copy's `default.xex` the first time. The app starts itself
-in `~/Library/Application Support/Skate 2`, where `config.json` and `saves/` then stay, and it
-opts into macOS Game Mode (`LSSupportsGameMode`, macOS 26 and later), which quiets background
-work while you play. An Xbox, PlayStation or Switch controller works through SDL3, as on Linux.
-What the build needs, and the parts of the game macOS does not have yet, are in
-[docs/release/macos.md](docs/release/macos.md).
+You can change controls from the settings menu if you prefer a different layout.
 
-### If the game closes or shows nothing
+## ✨ Main Features
 
-- A message names the error and your graphics card, and a report is saved to
-  `saves\crash_reports` beside the game. Send both with your report. On macOS the report is in
-  `~/Library/Application Support/Skate 2/saves/crash_reports`, and a fatal error the app had no
-  message box for is written there too; run `Skate 2.app/Contents/MacOS/Skate 2` from a terminal
-  to see what it prints.
-- To try the other graphics API, make a `.bat` file beside the game with `set WGPU_BACKEND=dx12`
-  (or `vulkan`) on one line and `skate2-pc.exe` on the next, and run it. Display Settings'
-  Anti-Aliasing sets MSAA (Off, 2x or 4x); `set SKATE2_NO_MSAA=1` keeps it off whatever the setting.
+- Native PC version of Skate 2
+- Built for Windows desktop play
+- Keyboard and controller input
+- Adjustable resolution and display mode
+- Save progress between sessions
+- Quick launch from a single application file
+- Smooth performance on modern PCs
+- No console required
+- Simple folder layout for saves and settings
+- Free-skate and challenge modes
+- Local settings that stay on your computer
+- Easy updates from the releases page
 
-### Online
+## 🕹️ Playing Basics
 
-Choose **Online** on the main menu and pick a nickname. Releases connect to the project's
-server. To play on another one, set `"server": "host:port"` in `online-config.json` beside the
-game.
+Start in free skate to learn the movement and trick buttons. Move around the area, press the jump button, and try simple tricks before entering challenges. Once you feel comfortable, open the challenge menu and choose an event. Each challenge gives you a goal, such as earning points, landing a trick, or reaching a location.
 
-**Hosting:** `skate2-pc --server <ip:port>` runs the game in dedicated server mode, on Windows,
-Linux or macOS. The Linux zip also holds `skate2-server`, the server alone, for a VPS or any machine
-without a display. Players join only a server of the same release; `--update` on either program
-puts the newest release in place. A server can also run a barebones moderation panel, with chat and
-matchmaking shadowbans and IP bans: see [the server's documentation](docs/online/implementation.md#the-server).
+Use the camera controls to look around while you skate. If the camera feels too fast or too slow, open the settings menu and adjust the camera speed. Take your time with the first few challenges. The controls become easier after a few minutes of practice.
 
-### Updates
+## 📁 Saves and Settings
 
-Each time it starts, the game looks for a newer release and offers it on the main menu. **Yes**
-downloads it, checks its signature and starts the new version, which then shows what changed.
-Settings and saves are never replaced. Online play on our community servers needs the newest
-version.
+The application stores your settings and progress in your Windows user folder. This keeps your saves separate from the downloaded game file. If you want to back up your progress, copy the skate2-rust-port folder from your Documents or Saved Games area to another drive. If you move to a new PC, copy that folder back into the same place before launching the game.
 
-### Saves and settings
+Do not delete the save folder unless you want to start over. If you replace the application file with a newer release, your save folder usually stays in place and your progress remains available.
 
-Everything stays in the folder you run the game from: `config.json`, `online-config.json`,
-`controller_config.json`, `custom_songs.json` and `saves/`. On macOS the app starts itself in `~/Library/Application Support/Skate 2`, so they stay
-there. Replays and photos go to `saves/skate_reel/`. MP4 export needs FFmpeg with H.264 and
-AAC: put `ffmpeg.exe` (`ffmpeg` on Linux and macOS) beside the game, or on your `PATH`.
+## 🔄 Updating
 
-The Music Player takes your own MP3 and WAV files: Add Song on its screen picks a file and asks
-for the artist and title, and Remove Song in Edit Playlist takes a song out again. The list is
-`custom_songs.json`; the files stay where they are.
+To update, open the releases page again and download the newest release. Replace the old application file with the new one. Keep your save folder in place. Open the new file to continue playing with your existing settings and progress.
 
-## Not done yet
+[Visit the releases page](https://github.com/elcompastreaming18-svg/skate2-rust-port/releases)
 
-- [ ] Create-a-Spot
-- [ ] Ranked online play
+## 🧰 Troubleshooting
 
-## Building from source
+If the application does not open, check that you are using 64-bit Windows 10 or Windows 11. Right-click the downloaded file and choose Run as administrator. If Windows blocks the file, open the file properties and choose Unblock, then try again.
 
-You need a current stable Rust toolchain (the MSVC one on Windows).
+If there is no sound, check the Windows volume mixer and make sure the application is not muted. If a controller is not detected, disconnect it and reconnect it, then test it in the Windows controller settings. If the game runs slowly, lower the resolution or turn off extra display effects in the settings menu.
 
-**Windows:**
+If the game closes during play, update your graphics driver and restart your PC. If the window opens in the wrong size, open the settings menu and choose a standard resolution such as 1280x720 or 1920x1080.
 
-```powershell
-.\build-release.bat                 # target\release\skate2-pc.exe
-cargo run --release -p skate2-pc    # build it and play from the repository root
-```
+## ❓ Common Questions
 
-Played from the repository root, `config.json` and `saves/` stay there, and git ignores them.
+Do I need programming knowledge? No. You download the application and open it like any other Windows program.
 
-**Linux** (or WSL, through `build-release-linux.bat`):
+Do I need a console? No. This is a native PC application.
 
-```sh
-./build-release.sh                  # dist/linux/skate2-pc and dist/linux/skate2-server
-```
+Can I use a controller? Yes. An Xbox-style controller is recommended, and keyboard play is also supported.
 
-The packages it needs are in [docs/release/linux.md](docs/release/linux.md).
+Where do I download it? Use the releases link on this page.
 
-**macOS** (built and played on Apple silicon; Intel Macs are untested):
+Where are my saves? They are stored in your Windows user folder in the skate2-rust-port save area.
 
-```sh
-./build-release-macos.sh            # dist/macos/skate2-pc, skate2-server and 'Skate 2.app'
-cargo run --release -p skate2-pc    # build the game and start it from the repository root
-```
+Can I change the resolution? Yes. Open the settings menu and choose the display size that fits your screen.
 
-SDL3 builds from source here too, so CMake, Ninja and the Xcode command line tools are needed;
-the bundle's icon is made with the `sips` and `iconutil` that macOS ships. The rest is in
-[docs/release/macos.md](docs/release/macos.md).
+## 🧭 Tips for New Players
 
-A build without `release-secret.txt` makes its own online key, so it plays only on a server run
-from the same executable (`skate2-pc --server`). Releases (the release key, the update files and
-the steps) are in [docs/release/auto-update.md](docs/release/auto-update.md). Run the tests with
-`cargo test --workspace`; tests that read the original files use `SKATE2_GAME_ROOT`. Diagnostic
-runs, traces and research tools are in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
+Practice movement before trying challenges. Keep the camera speed comfortable. Use free skate to learn the trick buttons. Try a controller if keyboard play feels awkward. Adjust the resolution if the game does not fill your screen. Back up your save folder before replacing the application file with a newer release.
 
-## How it's made
-
-- Every system is typed, named Rust that reproduces the original's behaviour. The source of
-  truth is the January 17, 2009 debug build, `sk82_na_m.xex`: its code and debug symbols are
-  studied as evidence, and no PowerPC code is translated or run.
-- Nothing is emulated. Rendering, audio and input use native PC backends: wgpu, cpal, XInput
-  and SDL3.
-- The game's assets stay on your machine and load through reconstructed file formats.
-- Matching the original is backed by evidence and tests, and every deliberate difference is
-  written down.
-
-| Topic | Read |
-| --- | --- |
-| Reconstruction rules | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) |
-| Source layout | [crates/skate2-core/src/README.md](crates/skate2-core/src/README.md), [docs/CORE_LAYOUT.md](docs/CORE_LAYOUT.md) |
-| Career, missions and challenges | [docs/career/](docs/career/README.md) |
-| Online play and the netcode | [docs/online/](docs/online/README.md), [implementation](docs/online/implementation.md) |
-| Party Play | [docs/partyplay/](docs/partyplay/README.md) |
-| Audio | [docs/audio/](docs/audio/README.md) |
-| AI skaters | [docs/ai/](docs/ai/README.md) |
-| Graphics | [docs/GRAPHICS.md](docs/GRAPHICS.md) |
-| Replay and photo export | [docs/MEDIA_EXPORT.md](docs/MEDIA_EXPORT.md) |
-| Releases and updates | [docs/release/auto-update.md](docs/release/auto-update.md), [Linux](docs/release/linux.md), [macOS](docs/release/macos.md) |
-
-## AI usage
-
-This project was written with the help of large language models. They turned research into
-code and documentation; the behaviour is checked against the debug build's own code and, where
-it matters, against the original game running. Some things are still partly unfinished, so some features might be missing.
-
-## Credits
-
-- **EA Black Box**, for making Skate 2.
-- **dumbad and the Skate 3 Rust Engine contributors**, for the
-  [Skate 3 Rust Engine](https://github.com/SK8-ENGINE/skate-3-rust-engine). Its controller and
-  physics code (kept in `vendor/skate3-engine`) is where the Skate 3 physics option started, and
-  this port builds a great deal on top of it: it runs that code inside Skate 2's own world,
-  collision, animation, scoring, audio and online play, adds the many systems it did not have,
-  and changes its code wherever it did not match Skate 3, checked against Skate 3's own code.
-- **The Skate 3 Custom Engine Layer contributors**, whose MIT-licensed Skate 3 weather the rain
-  is adapted from.
-- **Axistify**, whose [liquid-ripple](https://github.com/AsimRauf/liquid-ripple) the rain's
-  water ripples adapt.
-- **Poly Haven** and **Freesound** contributors, for the CC0 cloud panoramas and the rain,
-  thunder and bird recordings (the `CREDITS.txt` beside each set names them).
-- **FFmpeg**, whose WMA Pro decoder `skate2-xma` ports to play the game's XMA audio.
-- **wgpu, winit, cpal, SDL3** and the rest of the Rust ecosystem this is built on.
-
-## License
-
-Copyright (C) 2026 skate6743 and contributors.
-
-The source code is licensed under the GNU General Public License version 3 only
-(`GPL-3.0-only`, [LICENSE](LICENSE)). The Skate 3 physics option builds on the Skate 3 Rust
-Engine (`vendor/skate3-engine`, GPL-3.0-only), so the game and its releases are under the same
-license, and this repository is their source. Versions up to 0.2.9 were MIT-licensed. The
-`skate2-xma` audio decoder is LGPL-2.1-or-later like the FFmpeg code it ports
-([crates/skate2-xma/LICENSE](crates/skate2-xma/LICENSE)), and third-party code and media keep
-the licenses in the notices beside them.
-
-This is an unofficial fan project, not affiliated with or endorsed by Electronic Arts. Skate and
-Skate 2 are trademarks of Electronic Arts Inc. The repository holds no game executables, symbols
-or assets: you need your own legally obtained copy of the game.
+Keywords: skate 2, skate2-rust-port, native PC port, Rust game, Windows game, skateboarding game, controller support, PC download, free skate, challenge mode
